@@ -1,5 +1,13 @@
 - year: 2026
-  title: "Toward autonomous robotic-assisted and microrobotic surgery"
+  title: "Evolving grand challenges of robotics"
+  description: XXX
+  authors: G. Yang, J. Bellingham, P. E. Dupont, P. Fischer, R. Full, K. Goldberg, N. Jacobstein, C. Keplinger, V. Kumar, C. Laschi, H. Lipson, R. R. Murphy, M. McNutt, B. J. Nelson, S. Pane, B. Scassellati, R. H. Taylor, D. J. Weber, R. J. Wood,
+  link:
+    url: https://www.science.org/doi/epdf/10.1126/scirobotics.aej7050
+    display: Science Robotics, vol. 11, eaej7050, 2026
+  highlight: 0
+  
+- title: "Toward autonomous robotic-assisted and microrobotic surgery"
   description: XXX
   authors: S. Yang, B. Ha Kang, H. Min, J. P. Wachs, F. Alambeigi, J. P. Desai, P.E. Dupont, K. Yaeger, K. Andeson, A. Kuntz, R. Alterovitz, R. J. Webster III, N. Hata, J. S. Reisenauer, M. Clinch, A. Abramson, J. Ying Wu, T. Ranzani, P. C. Kim, A. S. Huang, C. Sun, H. F. Zhang, C. N. Riviere, E. R. Henderson, M. Yip, X. Dong, D. A. Wollin, D. H. Gracias, L. O. Mair, M. Karpelson, R. J. Wood, I. Cohen, M. S. Strano
   link:
