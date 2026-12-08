@@ -24,7 +24,7 @@ Due to the high volume of inquiries, we are unable to respond to each one indivi
 
 <div align="justify">We regularly welcome MS and PhD students from abroad who wish to do their research as part of our team. Visiting graduate students must already be enrolled in a graduate degree program at another institution and have independent funding to support their visit. If you are interested, please [email](mailto:Pierre.Dupont@childrens.harvard.edu) Prof. Pierre Dupont explaining how you know about the group and why you are interested in working with us. Include a CV and college transcript. 
 
-### PhD and MS students from abroad:
+### Prospective PhD students:
 
 Unfortunately, my hospital does not offer MS and PhD programs.
 
